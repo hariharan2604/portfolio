@@ -8,29 +8,39 @@ export const DATA = {
   location: "India",
   locationLink: "https://www.google.com/maps/place/India",
   description:
-    "Java backend engineer focused on API design, secure service workflows, and practical full-stack products.",
+    "Backend engineer with Java and .NET experience, focused on API design, secure service workflows, and practical full-stack products.",
   summary:
-    "I build APIs and service workflows with Java and Spring, alongside full-stack applications using Node.js, React, and Next.js. My projects include secure resource booking, expense sharing, investment operations, and live water-and-power monitoring. I focus on clear API boundaries, reliable data handling, and features that solve practical problems.",
+    "I build APIs and service workflows with Java/Spring and C#/ASP.NET Core, alongside full-stack applications using Node.js, React, and Next.js. My experience includes enterprise lending platforms, secure resource booking, expense sharing, investment operations, and live water-and-power monitoring. I focus on clear API boundaries, reliable data handling, and features that solve practical problems.",
   avatarUrl: "/profile-upright.webp",
   resumeUrl: "/hariharan-jayachandran-resume.pdf",
-  featuredSkills: ["Java", "Spring Boot", "REST APIs", "MySQL", "Docker"],
+  featuredSkills: ["C#", "ASP.NET Core", "Java", "Spring Boot", "REST APIs"],
   skillGroups: [
     {
       title: "Languages",
-      skills: ["Java", "Python", "TypeScript", "JavaScript"],
+      skills: ["Java", "C#", "Python", "TypeScript", "JavaScript"],
     },
     {
       title: "Backend & APIs",
       skills: [
+        "ASP.NET Core",
+        ".NET Core",
         "Spring Boot",
         "Spring MVC",
         "Spring Data JPA",
-        "Spring Security",
-        "Hibernate",
-        "REST APIs",
-        "Microservices",
         "Node.js",
         "Express.js",
+        "RESTful API Development",
+        "Microservices",
+      ],
+    },
+    {
+      title: "Security",
+      skills: [
+        "ASP.NET Core Security",
+        "Spring Security",
+        "JWT",
+        "Authentication & Authorization",
+        "Role-Based Access Control",
       ],
     },
     {
@@ -39,11 +49,17 @@ export const DATA = {
     },
     {
       title: "Databases & data",
-      skills: ["DB2", "MySQL", "MongoDB", "SQL", "Query Optimization"],
+      skills: [
+        "Microsoft SQL Server",
+        "MySQL",
+        "MongoDB",
+        "SQL",
+        "Query Optimization",
+      ],
     },
     {
       title: "Testing & quality",
-      skills: ["JUnit", "Mockito", "Postman"],
+      skills: ["JUnit", "Mockito", "Postman", "Swagger", "Open API"],
     },
     {
       title: "Cloud & delivery",
@@ -94,6 +110,27 @@ export const DATA = {
 
   work: [
     {
+      company: "Novac Technology Solutions",
+      href: "https://www.novactech.com/",
+      location: "Chennai, India",
+      title: "Software Engineer",
+      logoUrl: "/novac.svg",
+      logoShape: "wide",
+      start: "Nov 2026",
+      end: "Present",
+      description:
+        "Contributing to the development and enhancement of enterprise lending platforms in the Banking, Financial Services, and Insurance (BFSI) domain using C# and ASP.NET Core. Developing RESTful APIs and implementing backend business logic to support lending workflows and platform functionalities. Working with Entity Framework Core (EF Core), LINQ, and SQL Server for database operations, data access, and persistence.",
+      technologies: [
+        "C#",
+        "ASP.NET Core",
+        "Entity Framework EF-Core",
+        "LINQ",
+        "SQL Server",
+        "Microservices",
+        "Git",
+      ],
+    },
+    {
       company: "Tata Consultancy Services",
       href: "https://www.tcs.com/",
       location: "Chennai, India",
@@ -117,28 +154,28 @@ export const DATA = {
         "Git",
       ],
     },
-    {
-      company: "Novac Technology Solutions",
-      href: "https://www.novactech.com/",
-      location: "Chennai, India",
-      title: "Backend Development Intern",
-      logoUrl: "/novac.svg",
-      logoShape: "wide",
-      start: "Aug 2023",
-      end: "Dec 2023",
-      description:
-        "Worked on backend features with Express.js and MySQL, including query optimization, caching, and payload handling. Replaced Webpack with ESBuild to streamline bundling and CI/CD, and worked with Git and Nginx.",
-      technologies: [
-        "Express.js",
-        "MySQL",
-        "HTML",
-        "CSS",
-        "jQuery",
-        "Git",
-        "ESBuild",
-        "Nginx",
-      ],
-    },
+    // {
+    //   company: "Novac Technology Solutions",
+    //   href: "https://www.novactech.com/",
+    //   location: "Chennai, India",
+    //   title: "Backend Development Intern",
+    //   logoUrl: "/novac.svg",
+    //   logoShape: "wide",
+    //   start: "Aug 2023",
+    //   end: "Dec 2023",
+    //   description:
+    //     "Worked on backend features with Express.js and MySQL, including query optimization, caching, and payload handling. Replaced Webpack with ESBuild to streamline bundling and CI/CD, and worked with Git and Nginx.",
+    //   technologies: [
+    //     "Express.js",
+    //     "MySQL",
+    //     "HTML",
+    //     "CSS",
+    //     "jQuery",
+    //     "Git",
+    //     "ESBuild",
+    //     "Nginx",
+    //   ],
+    // },
   ],
   education: [
     {

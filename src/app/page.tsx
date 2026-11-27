@@ -52,7 +52,7 @@ export default function Page() {
             <span>Portfolio / Software engineering</span>
             <span>{DATA.location} · {new Date().getFullYear()}</span>
           </div>
-          <p className="section-eyebrow">Java backend engineer</p>
+          <p className="section-eyebrow">Java & .NET backend engineer</p>
           <h1 className="mt-4 text-5xl font-semibold leading-[0.95] tracking-[-0.06em] sm:text-7xl lg:text-[5.5rem]">
             <TypingName name={DATA.name.split(" ")[0]} />
             <span className="text-primary">.</span>
@@ -93,6 +93,8 @@ export default function Page() {
             <span>REST APIs</span>
             <span aria-hidden="true" className="text-border">/</span>
             <span>Spring</span>
+            <span aria-hidden="true" className="text-border">/</span>
+            <span>.NET</span>
           </div>
         </div>
 
@@ -129,7 +131,7 @@ export default function Page() {
               </div>
 
               <div className="mt-8 w-full max-w-[220px] rounded-full border border-foreground/10 bg-background/60 px-3 py-2 text-center font-mono text-[8px] uppercase tracking-[0.22em] text-foreground/80 shadow-inner shadow-foreground/5 backdrop-blur-sm sm:text-[9px]">
-                Java · Spring · Product
+                Java · Spring · .NET · C#
               </div>
             </div>
 
@@ -165,7 +167,7 @@ export default function Page() {
         <div className="grid gap-8 md:grid-cols-[0.7fr_1.3fr] md:gap-16">
           <div>
             <p className="font-mono text-xs uppercase leading-6 tracking-wide text-muted-foreground">
-              Backend systems
+              Java & .NET systems
               <br />
               Full-stack foundations
               <br />
@@ -185,7 +187,7 @@ export default function Page() {
           number="03"
           eyebrow="Selected work"
           title="Projects built to solve real problems."
-          description="Selected work across investment operations, backend APIs, computer vision, and real-time monitoring—showcasing product thinking and end-to-end execution."
+          description="Selected work across enterprise lending, investment operations, backend APIs, computer vision, and real-time monitoring—showcasing product thinking and end-to-end execution."
         />
         <div className="grid gap-x-8 gap-y-10 md:auto-rows-fr md:grid-cols-2 lg:gap-x-10">
           {DATA.projects.map((project, index) => (
