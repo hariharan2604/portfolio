@@ -133,9 +133,9 @@ export function ProjectCard({
         <h3 className="min-h-12 text-lg font-semibold leading-snug tracking-tight transition-colors duration-200 group-hover:text-primary group-focus-within:text-primary sm:text-xl">
           {title}
         </h3>
-        <Markdown className="prose prose-sm mt-3 max-w-none text-pretty leading-6 text-muted-foreground prose-p:my-0 dark:prose-invert">
-          {description}
-        </Markdown>
+        <div className="prose prose-sm mt-3 max-w-none text-pretty leading-6 text-muted-foreground prose-p:my-0 dark:prose-invert">
+          <Markdown>{description}</Markdown>
+        </div>
         {tags.length > 0 && (
           <div className="mt-auto flex min-h-16 flex-wrap content-start gap-1.5 pt-4">
             {tags.slice(0, 6).map((tag) => (
